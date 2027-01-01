@@ -13,7 +13,7 @@ except:
 
 if api_key:
     genai.configure(api_key=api_key)
-    model = genai.GenerativeModel("gemini-1.5-flash")
+    model = genai.GenerativeModel("gemini-flash-latest")
 
     # 1. PDF Upload
     pdf_file = st.file_uploader("Apni PDF yaha daalo", type="pdf")
